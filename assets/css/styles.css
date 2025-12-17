@@ -413,7 +413,7 @@ html {
 }
 
 .candidate-table tbody tr:hover {
-  background: #f9fbff;
+  background: #f9fbff !important;
 }
 .candidate-table .col-check {
   width: 32px;

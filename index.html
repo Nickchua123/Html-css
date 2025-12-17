@@ -26,16 +26,20 @@
   </head>
 
   <body>
+    <!-- ===================== App State ===================== -->
+    <!-- Checkbox dùng để toggle modal bằng CSS -->
     <input type="checkbox" id="candidate-modal-toggle" class="modal-toggle" />
-    <!-- container -->
+    <!-- ===================== App Shell ===================== -->
+    <!-- Container -->
     <div class="container display-flex flex-direction-column">
-      <!-- header -->
+      <!-- ===================== Header ===================== -->
+      <!-- Header -->
       <div class="header display-flex justify-content-between">
-        <!-- header-left -->
+        <!-- Header left -->
         <div class="header-left justify-content-left">
-          <!-- navigation bar -->
+          <!-- Navigation: app icon + logo + module title -->
           <div class="navbar-title display-flex align-items-center">
-            <!-- navbar-icon  -->
+            <!-- Navigation icon -->
             <div class="booking-title display-flex">
               <div class="navbar-icon icon-switch-app pointer"></div>
             </div>
@@ -45,9 +49,9 @@
                 <div class="navbar-icon logo-recruitment"></div>
               </div>
             </div>
-            <div class="title-name m-r-24 pointer">Tuyển dụng</div>
+            <div class="title-name mr-24 pointer">Tuyển dụng</div>
           </div>
-          <!-- Search-Bar -->
+          <!-- Search bar -->
           <div class="align-items-center display-flex wrap-navbar-search">
             <div
               class="dx-texteditor-container align-items-center display-flex"
@@ -63,12 +67,12 @@
             </div>
           </div>
         </div>
-        <!-- header-right -->
+        <!-- Header right -->
         <div
           class="header-right display-flex align-items-center justify-content-between"
         >
           <div
-            class="recruitment-page display-flex pointer btn-secondary-2 m-r-20"
+            class="recruitment-page display-flex pointer btn-secondary-2 mr-20"
           >
             <div class="icon-global"></div>
             <div class="icon-text">Website tuyển dụng</div>
@@ -76,28 +80,28 @@
           <div class="notification-icon-container">
             <div class="icon-notification-version"></div>
           </div>
-          <div class="m-r-12">
+          <div class="mr-12">
             <div class="aln-cs-store-icon"></div>
           </div>
-          <div class="m-r-12 border-circle">
+          <div class="mr-12 border-circle">
             <div class="apui-user-controlpanel-item"></div>
           </div>
           <div class="mx-3 border-circle">
             <div class="message-icon"></div>
           </div>
-          <div class="m-r-12 border-circle">
+          <div class="mr-12 border-circle">
             <div class="notification-icon"></div>
           </div>
-          <div class="m-r-12 border-circle">
+          <div class="mr-12 border-circle">
             <div class="help-icon"></div>
           </div>
-          <div class="m-r-12 border-circle">
+          <div class="mr-12 border-circle">
             <div class="more-icon"></div>
           </div>
-          <div class="m-r-12 border-circle">
+          <div class="mr-12 border-circle">
             <div class="book-icon"></div>
           </div>
-          <div class="m-r-12">
+          <div class="mr-12">
             <img
               class="img-user-avata"
               src="/assets/images/header/Image.png"
@@ -107,11 +111,14 @@
         </div>
       </div>
 
-      <!-- content -->
+      <!-- ===================== Layout ===================== -->
+      <!-- Layout: sidebar + main content -->
       <div class="content">
-        <!-- sidebar -->
+        <!-- ===================== Sidebar ===================== -->
+        <!-- Sidebar -->
         <div class="sidebar">
           <div class="sidebar-item-list flex-direction-column display-flex">
+            <!-- Sidebar menu items -->
             <div class="sidebar-container pos-relative">
               <div class="sidebar-item align-items-center pointer">
                 <a href="#" class="sidebar-item-link">
@@ -232,6 +239,7 @@
               </div>
             </div>
 
+            <!-- Sidebar bottom -->
             <div class="bottom-area pos-absolute">
               <div
                 class="collapse-btn display-flex align-items-center pointer"
@@ -243,20 +251,23 @@
             </div>
           </div>
         </div>
-        <!-- main-content -->
-        <div class="main-content flex1 flex-direction-column pos-relative">
-          <!-- title-header -->
+        <!-- ===================== Main Content ===================== -->
+        <!-- Main content-->
+        <div class="main-content flex-1 flex-direction-column pos-relative">
+          <!-- Page header: title + actions -->
           <div class="title-header justify-content-between display-flex">
             <div class="title-left">Ứng viên</div>
             <div class="title-right display-flex">
+              <!-- Action: open modal add candidate -->
               <label
                 id="open-candidate-modal"
                 for="candidate-modal-toggle"
                 class="btn-secondary-1 btn-primary pointer"
               >
                 <div class="icon icon-add"></div>
-                <span class="title-name m-r-12">Thêm ứng viên</span>
+                <span class="title-name mr-12">Thêm ứng viên</span>
               </label>
+              <!-- Action: more options -->
               <div
                 class="more-insert-option justify-content-center display-flex align-items-center pointer"
               >
@@ -264,9 +275,11 @@
               </div>
             </div>
           </div>
+          <!-- Candidates section: toolbar + table -->
           <div class="candidates-wrapper display-flex flex-direction-column">
-            <!-- candidates-content -->
+            <!-- Candidates content container -->
             <div class="candidates-wrapper-content display-flex">
+              <!-- Toolbar: search + action icons -->
               <div
                 class="candidates-toolbar display-flex justify-content-between align-items-center"
               >
@@ -305,6 +318,7 @@
                   </button>
                 </div>
               </div>
+              <!-- Candidate table -->
               <div class="table-wrapper">
                 <table class="candidate-table">
                   <thead>
@@ -340,6 +354,7 @@
                   <tbody id="candidate-table-body"></tbody>
                 </table>
               </div>
+              <!-- Candidate table footer: paging info + navigation -->
               <div
                 class="table-footer display-flex justify-content-between align-items-center"
               >
@@ -374,8 +389,11 @@
           </div>
         </div>
       </div>
+      <!-- ===================== Candidate Modal ===================== -->
+      <!-- Popup thêm/sửa ứng viên -->
       <div class="modal-overlay">
         <div class="modal-dialog">
+          <!-- Modal header -->
           <div
             class="modal-header display-flex justify-content-between align-items-center"
           >
@@ -385,7 +403,9 @@
               class="icon icon-close pointer modal-close"
             ></div>
           </div>
+          <!-- Modal body -->
           <div class="modal-body">
+            <!-- Upload/drag-drop area -->
             <div class="upload-box">
               <p class="upload-title">Kéo thả hoặc bấm vào đây để tải CV lên</p>
               <p class="upload-sub">
@@ -393,6 +413,7 @@
                 &lt; hơn 15 Mb)
               </p>
             </div>
+            <!-- Candidate form -->
             <div class="modal-form">
               <div class="avatar-uploader">
                 <div class="avatar-placeholder">Ảnh</div>
@@ -613,6 +634,7 @@
               </div>
             </div>
           </div>
+          <!-- Modal footer -->
           <div class="modal-footer display-flex justify-content-end">
             <label for="candidate-modal-toggle" class="btn-cancel pointer"
               >Hủy</label
@@ -621,8 +643,11 @@
           </div>
         </div>
       </div>
+      <!-- ===================== Toast ===================== -->
       <div id="toast-container"></div>
 
+      <!-- ===================== Scripts ===================== -->
+      <!-- Load order matters: data -> utils -> ui -> features -> main -->
       <script src="js/data/candidate-data.js"></script>
       <script src="js/data/candidate-storage.js"></script>
       <script src="js/utils/constants.js"></script>
@@ -635,6 +660,7 @@
       <script src="js/ui/modal.js"></script>
       <script src="js/features/candidate-form.js"></script>
       <script src="js/features/candidate-table.js"></script>
+      <!-- App entry -->
       <script src="js/main.js"></script>
     </div>
   </body>
