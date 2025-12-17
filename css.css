@@ -1,0 +1,12 @@
+.container {
+  background-color: antiquewhite;
+  min-height: 100vh;
+}
+.header {
+  background-color: aqua;
+  height: 60px;
+}
+.content {
+  flex: 1;
+  background-color: #fff;
+}

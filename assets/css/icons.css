@@ -1,0 +1,368 @@
+/* default icon */
+.icon {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  mask-image: url(/assets/icons/ICON.svg);
+  mask-repeat: no-repeat;
+  background-color: #212121;
+  display: inline-block;
+}
+
+/* common icon */
+.dx-icon {
+  background-position: 50% 50%;
+  display: inline-block;
+  font-size: inherit;
+  text-rendering: auto;
+}
+
+.icon-default {
+  mask-image: url(/assets/icons/ICON.svg);
+  width: 20px;
+  height: 20px;
+}
+
+/* navbar icon */
+.navbar-icon {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  background-color: aliceblue;
+}
+
+/* Icon Switch App */
+.icon-switch-app {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  mask-image: url(/assets/icons/navbar/icon-swich-app-white.248ca01677e3e31a.svg);
+}
+
+/* Logo Recruitment */
+.logo-recruitment {
+  background-image: url(/assets/icons/navbar/logo-recruitment-new.d56a0096f9a2229b.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: transparent;
+  width: 32px;
+  height: 32px;
+  margin-top: 8px;
+}
+/* Icon Search */
+.dx-icon-search::before {
+  font-family: DXIcons;
+  content: "\f027";
+  font-size: 17px;
+  height: 32px;
+  line-height: 32px;
+  color: #999;
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 10px;
+}
+
+/* Icon Right Nav */
+.btn-secondary-2 .ic-svg {
+  background-color: #7a8188 !important;
+}
+
+.icon-global {
+  margin-top: 3px;
+  margin-right: 10px;
+  margin-bottom: 2px;
+  width: 21px;
+  height: 21px;
+  min-width: 20px;
+  mask-image: url(/assets/icons/ICON.svg);
+  mask-repeat: no-repeat;
+  mask-position: 0 -608px;
+  background-color: #7a8188;
+}
+.notification-icon-container .icon-notification-version {
+  background: url(/assets/icons/navbar/icon-notification-version.d5e3dc604036ed5b.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 24px;
+  height: 24px;
+}
+.aln-cs-store-icon {
+  height: 20px;
+  aspect-ratio: 1 / 1;
+  background: url(/assets/icons/navbar/cs-icon-store.svg) no-repeat center;
+  background-size: 20px 20px;
+  cursor: pointer;
+}
+
+.apui-user-controlpanel-item {
+  background: url(/assets/icons/navbar/apui-user-controlpanel-item.svg);
+  width: 32px;
+  height: 32px;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+
+.message-icon {
+  background: url(/assets/icons/navbar/message-icon.svg);
+  width: 32px;
+  height: 32px;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+
+.notification-icon {
+  background: url(/assets/icons/navbar/notice-icon.svg);
+  width: 32px;
+  height: 32px;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+
+.help-icon {
+  background: url(/assets/icons/navbar/help-icon.svg);
+  width: 32px;
+  height: 32px;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+
+.more-icon {
+  background: url(/assets/icons/navbar/more-icon.svg);
+  width: 32px;
+  height: 32px;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+
+.book-icon {
+  background: url(/assets/icons/navbar/book-icon.svg);
+  width: 32px;
+  height: 32px;
+  margin-top: 0 !important;
+  border-radius: 16px;
+  background-position: center;
+  background-size: 24px;
+  background-repeat: no-repeat;
+  overflow: unset;
+  cursor: pointer;
+}
+.img-user-avata {
+  width: 100%;
+  height: 100%;
+  max-width: 32px;
+  max-height: 32px;
+  border-radius: 50%;
+}
+
+/* Icon Sidebar */
+
+/*  */
+.icon-sb-recruiment {
+  mask-position: -94px -113px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+.icon-sb-candidate {
+  mask-position: -24px -112px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-calendar {
+  mask-position: -144px -113px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-talent-pools {
+  mask-position: 0px -112px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-recruitment-campaign-active {
+  mask-position: -73px -633px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-task {
+  mask-position: -336px -113px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-email-ai-marketing {
+  mask-position: -160px -248px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-chat-box {
+  mask-position: -72px -845px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-report {
+  mask-position: -72px -113px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-sb-setting {
+  mask-position: -359px -614px;
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+.icon-education {
+  width: 15px;
+  min-width: 15px;
+  height: 15px;
+  mask-position: -305px -33px;
+  mask-repeat: no-repeat;
+  background-color: #9d9d9d;
+}
+
+.icon-close {
+  mask-position: -75px -141px;
+  mask-repeat: no-repeat;
+  background-color: #9d9d9d;
+  /* width: 22px;
+  height: 22px;
+  min-width: 22px; */
+}
+.icon-close:hover {
+  color: #111827;
+}
+/* Icon Left */
+.icon-left {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -60px -696px;
+  mask-repeat: no-repeat;
+  background-color: #ffffff;
+  margin: unset;
+}
+
+/* Icon Add */
+.icon-add {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  margin-top: -2px;
+  background-color: #ffffff;
+  mask-position: -20px -656px;
+  mask-repeat: no-repeat;
+}
+
+.icon-dropdown {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  mask-position: -32px -48px;
+  mask-repeat: no-repeat;
+  background: #ffffff;
+}
+
+/* icon main-content */
+.action-btn .icon-filter {
+  mask-image: url(/assets/icons/ICON.svg);
+  mask-position: -38px -656px;
+  mask-repeat: no-repeat;
+  background-color: #7a8188;
+  height: 18px;
+}
+
+.action-btn .icon-refresh {
+  mask-image: url(/assets/icons/ICON.svg);
+  mask-position: -58px -656px;
+  mask-repeat: no-repeat;
+  background-color: #7a8188;
+  height: 18px;
+}
+
+.action-btn .icon-sort {
+  mask-image: url(/assets/icons/ICON.svg);
+  mask-position: 0 -844px;
+  mask-repeat: no-repeat;
+  background-color: #7a8188;
+  height: 18px;
+}
+
+.action-btn .icon-settings {
+  mask-image: url(/assets/icons/ICON.svg);
+  mask-position: -24px -604px;
+  mask-repeat: no-repeat;
+  background-color: #7a8188;
+  height: 30px;
+}
+
+/* ===============================
+   ICON EDIT (✏️) – dùng SVG mask
+   =============================== */
+.icon-edit {
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  mask-repeat: no-repeat;
+  mask-position: -180px -656px;
+  background-color: #7a8188 !important; /* xám admin */
+}
+/* ===============================
+   TOAST ICONS – dùng ICON.svg
+   =============================== */
+
+.icon-toast-success,
+.icon-toast-error {
+  width: 35px;
+  height: 35px;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+/* Thành công */
+.icon-toast-success {
+  background-image: url(/assets/icons/success.png);
+}
+
+/* Thất bại */
+/* .icon-toast-error {
+  background-image: url(/assets/icons/error.png);
+} */
+
+/* Icon lỗi */
+.icon-toast-error {
+  background-image: url(/assets/icons/error.png);
+}
