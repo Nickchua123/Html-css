@@ -1,0 +1,101 @@
+/* utilities.css - helper classes */
+
+.display-flex {
+  display: flex;
+}
+.display-block {
+  display: block;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+.justify-content-left {
+  justify-content: left;
+}
+.justify-content-between {
+  justify-content: space-between;
+}
+.justify-content-around {
+  justify-content: space-around;
+}
+.justify-content-end {
+  justify-content: end;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.flex-direction-column {
+  flex-direction: column;
+}
+.flex-direction-row {
+  flex-direction: row;
+}
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.pos-relative {
+  position: relative !important;
+}
+.pos-absolute {
+  position: absolute !important;
+}
+
+.mx-3 {
+  margin-right: 1rem !important;
+}
+.mr-12 {
+  margin-right: 12px;
+}
+.mr-20 {
+  margin-right: 20px;
+}
+.mr-24 {
+  margin-right: 24px;
+}
+
+.pointer {
+  cursor: pointer !important;
+}
+
+.text-bold {
+  font-weight: bold;
+}
+
+.no-bg {
+  background: none !important;
+  background-color: transparent !important;
+}
+.no-hover-bg:hover {
+  background: none !important;
+  background-color: transparent !important;
+}
+.no-box-shadow-hover:hover {
+  box-shadow: none !important;
+}
+
+/* State */
+.active {
+  font-weight: bold;
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #e1e4e8;
+  padding: 16px 0px;
+}
+
+.border-circle :hover {
+  background-color: #e5e5e5;
+  border-radius: 50%;
+}
+

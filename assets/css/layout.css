@@ -1,0 +1,257 @@
+/* layout.css - app shell, header, sidebar, main layout */
+
+/* container */
+.container {
+  width: auto;
+  height: 100vh;
+  background-color: aqua;
+}
+
+/* header */
+.container .header {
+  height: 48px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  color: #1e2633;
+  background: #ffffff;
+  padding-right: 14px;
+}
+
+.header-left {
+  display: flex;
+  max-width: 650px;
+  width: auto;
+}
+
+.header-left .navbar-title {
+  background-image: url(/assets/images/header/navbar-bg-noel.ff04816e6511986f.svg);
+  background-position: left;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-left: 16px;
+}
+
+.header-left .navbar-logo-container {
+  width: 40px;
+  height: 48px;
+  overflow: hidden;
+  margin-left: 34px;
+  margin-right: 10px;
+}
+
+.header-left .navbar-bg {
+  background-image: url(/assets/images/header/event-header.8a0adb3bd0c107ff.svg);
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 48px;
+  width: 103px;
+  position: absolute;
+  bottom: 0px;
+  z-index: 1;
+  margin-left: 2px;
+}
+
+.header-left .navbar-title .title-name {
+  color: #1f1f1f;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  user-select: none;
+  margin-left: -12px;
+}
+
+/* Input NAV */
+.dx-texteditor-container {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.dx-texteditor-input-container {
+  display: flex;
+  flex-grow: 1;
+  position: relative;
+  align-items: baseline;
+}
+
+.navbar-search {
+  width: 365px;
+  height: 32px;
+  background-color: #f2f2f2;
+  border: none;
+  border-radius: 4px;
+  color: #000000;
+  font-family: Inter;
+  outline: 0;
+  color: #333;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Helvetica Neue", "Segoe UI", helvetica, verdana, sans-serif;
+  line-height: 1.35715;
+}
+.dx-texteditor-input-container .dx-texteditor-input {
+  padding: 1px 16px 1px 32px;
+}
+
+.notification-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: transparent;
+  margin-right: 12px;
+}
+
+/* layout */
+.content {
+  position: relative;
+  height: calc(100% - 48px);
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  background-color: #ebecef;
+}
+
+.content .sidebar {
+  width: 233px;
+  background-color: #051529;
+  position: relative;
+  background-image: url(/assets/images/sidebar/event-sidebar.86fc6daf7938e471.svg);
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+  transition: width 0.5s ease-in-out;
+}
+
+.sidebar .sidebar-item-list {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  padding-top: 32px;
+  padding-bottom: 16px;
+}
+
+.sidebar-item {
+  font-weight: 500;
+  position: relative;
+  font-size: 14px;
+}
+
+.sidebar-item-link {
+  text-decoration: none;
+  outline: none;
+}
+
+.sidebar-container .item-content {
+  color: #c5ccd5;
+  border-radius: 4px;
+  padding: 8px 12px;
+  margin: 12px;
+  margin-top: unset;
+}
+
+.sidebar-container .item-content :active {
+  background-color: #2680eb;
+  color: #ffffff;
+}
+.sidebar-container .item-content:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #c5ccd5;
+}
+
+.icon-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.sidebar .bottom-area {
+  bottom: 16px;
+  padding: 0 12px;
+  width: 100%;
+}
+
+.sidebar .bottom-area .collapse-btn {
+  height: 40px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 8px;
+  border: 1px solid #dee2e6;
+}
+
+.text-content {
+  color: #ffffff;
+  font-weight: 500;
+  margin-left: 12px;
+  font-size: 14px;
+}
+.icon-left {
+  transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-origin: center;
+}
+
+/* Sidebar collapsed state */
+.sidebar-collapsed .sidebar {
+  width: 64px;
+}
+.sidebar-collapsed .icon-text {
+  display: none;
+}
+.sidebar-collapsed .sidebar-container .item-content {
+  justify-content: center;
+  padding: 8px;
+}
+.sidebar-collapsed .collapse-btn .icon-left {
+  transform: rotate(180deg);
+}
+.sidebar-collapsed .collapse-btn .text-content {
+  display: none;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+.content .main-content {
+  background-color: #ebecef;
+}
+
+.title-header {
+  width: 100%;
+  height: 50px;
+  padding: 16px 24px 0 24px;
+}
+
+.title-header .title-left {
+  font-size: 20px;
+  font-weight: 700;
+  padding-top: 8px;
+  padding-bottom: 4px;
+}
+
+.title-right .title-name {
+  margin-left: 8px;
+  font-weight: 500;
+}
+
+.more-insert-option {
+  width: 40px !important;
+  height: 36px;
+  margin-left: -4px;
+  border-left: 1px solid #176cd1;
+  background: #2680eb !important;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+  justify-content: center;
+  display: flex;
+  z-index: 3;
+}
+

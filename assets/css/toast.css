@@ -1,0 +1,43 @@
+/* toast.css - notifications */
+
+#toast-container {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 5000;
+  pointer-events: none;
+}
+
+.toast {
+  min-width: 300px;
+  max-width: 420px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: auto;
+}
+
+.toast-message {
+  color: #fff;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.toast-success {
+  background-color: #5cb85c;
+}
+
+.toast-error {
+  background-color: #ef4444;
+}
+
